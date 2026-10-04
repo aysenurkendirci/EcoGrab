@@ -21,26 +21,21 @@ https://github.com/user-attachments/assets/1bf80b75-97cb-4a51-87c7-4d701ef34d50
 Selected screens from the EcoGrab mobile application:
 
 <p align="center">
-  <img width="495" height="1033" alt="7" src="https://github.com/user-attachments/assets/8a389d95-1205-44af-b40e-a595971e98ca" />
-  <img width="495" height="1033" alt="8" src="https://github.com/user-attachments/assets/c7df4d4f-960f-471c-afbd-e8ac8a0f278b" />
-  <img width="495" height="1033" alt="9" src="https://github.com/user-attachments/assets/75df6b35-500f-43ae-b88d-9bca7036e909" />
-  <img width="495" height="1034" alt="10" src="https://github.com/user-attachments/assets/2c217ac8-2102-402e-ae4c-7050d7a93fb2" />
+  <img src="https://github.com/user-attachments/assets/8a389d95-1205-44af-b40e-a595971e98ca" width="160" />
+  <img src="https://github.com/user-attachments/assets/c7df4d4f-960f-471c-afbd-e8ac8a0f278b" width="160" />
+  <img src="https://github.com/user-attachments/assets/75df6b35-500f-43ae-b88d-9bca7036e909" width="160" />
+  <img src="https://github.com/user-attachments/assets/2c217ac8-2102-402e-ae4c-7050d7a93fb2" width="160" />
+  <img src="https://github.com/user-attachments/assets/992630aa-120c-457c-925b-43fd2507cdcb" width="160" />
 </p>
 
 <p align="center">
-  <img width="495" height="1033" alt="11" src="https://github.com/user-attachments/assets/992630aa-120c-457c-925b-43fd2507cdcb" />
-  <img width="495" height="1033" alt="2" src="https://github.com/user-attachments/assets/b740acef-db83-4742-a32c-360f8a461b7e" />
-  <img width="495" height="1033" alt="3" src="https://github.com/user-attachments/assets/e8c3d710-8f4d-4ba7-a1e2-e9f80f652802" />
-  <img width="495" height="1033" alt="4" src="https://github.com/user-attachments/assets/caeebcde-98f0-4e96-9f01-f5434a9808e2" />
+  <img src="https://github.com/user-attachments/assets/b740acef-db83-4742-a32c-360f8a461b7e" width="160" />
+  <img src="https://github.com/user-attachments/assets/e8c3d710-8f4d-4ba7-a1e2-e9f80f652802" width="160" />
+  <img src="https://github.com/user-attachments/assets/caeebcde-98f0-4e96-9f01-f5434a9808e2" width="160" />
+  <img src="https://github.com/user-attachments/assets/56ac25c5-294f-438f-ad96-63e4d434b079" width="160" />
+  <img src="https://github.com/user-attachments/assets/f0f655b9-16b0-473a-aae3-1ca2dcfe3488" width="160" />
 </p>
-
-<p align="center">
-  <img width="495" height="1033" alt="5" src="https://github.com/user-attachments/assets/56ac25c5-294f-438f-ad96-63e4d434b079" />
-  <img width="495" height="1033" alt="6" src="https://github.com/user-attachments/assets/f0f655b9-16b0-473a-aae3-1ca2dcfe3488" />
-</p>
-
 > The screenshots showcase selected parts of the application. The complete workflow can be explored through the demo video above.
-
 ---
 
 ## 🎯 Overview

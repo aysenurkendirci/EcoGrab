@@ -487,20 +487,3 @@ EcoGrab aims to create value for both businesses and customers by:
 
 ---
 
-## 🔮 Future Improvements
-
-- Payment integration
-- Push notifications
-- Dedicated admin dashboard
-- Advanced analytics
-- Seller reporting
-- Advanced map filters
-- Multi-language support
-- AI-powered recommendations
-- Cloud deployment and CI/CD
-
----
-
-### 🌱 EcoGrab
-
-**Turning surplus food into opportunities instead of waste.**

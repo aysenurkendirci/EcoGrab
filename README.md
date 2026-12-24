@@ -383,6 +383,8 @@ dotnet build
 dotnet run
 ```
 
+> Set the values in [Configuration](#configuration) before `dotnet run`.
+
 Swagger:
 
 ```text
@@ -391,34 +393,41 @@ https://localhost:5001/swagger
 
 > The port may vary depending on the local environment.
 
+### Configuration
+
+Secrets are not stored in the repository: the connection string, `Jwt:SecretKey` and `GeminiConfig:ApiKey` are empty in `appsettings.json`. For local development, set them with .NET user secrets in `backend/FoodWaste.API`:
+
+```bash
+dotnet user-secrets set "ConnectionStrings:DefaultConnection" "Server=your-server;Database=FoodWasteDb;User Id=your-user;Password=your-password;"
+dotnet user-secrets set "Jwt:SecretKey" "<at-least-32-random-characters>"
+dotnet user-secrets set "GeminiConfig:ApiKey" "<your-gemini-api-key>"
+```
+
+User secrets are only read in the `Development` environment. On a server, use environment variables instead: `ConnectionStrings__DefaultConnection`, `Jwt__SecretKey` and `GeminiConfig__ApiKey`.
+
+The API does not start without `Jwt:SecretKey`. Without `GeminiConfig:ApiKey` it runs, but the chatbot cannot answer.
+
 ### Database
 
-Configure the connection string in:
-
-```text
-backend/FoodWaste.API/appsettings.json
-backend/FoodWaste.API/appsettings.Development.json
-```
-
-Example:
-
-```json
-{
-  "ConnectionStrings": {
-    "DefaultConnection": "Server=your-server;Database=FoodWasteDb;User Id=your-user;Password=your-password;"
-  }
-}
-```
+The connection string is set in [Configuration](#configuration). The scripts in `backend/database` read the server and password from the `ECOGRAB_DB_SERVER` (host name only, e.g. `your-server.database.windows.net`) and `ECOGRAB_DB_PASSWORD` environment variables.
 
 > Never commit production credentials or sensitive connection strings.
 
 ### Flutter
+
+The map needs a Google Maps API key. Put it in `mobile/food_waste_app/android/local.properties`, which is git-ignored:
+
+```properties
+MAPS_API_KEY=<your-maps-api-key>
+```
 
 ```bash
 cd mobile/food_waste_app
 flutter pub get
 flutter run
 ```
+
+> Restrict the key in Google Cloud Console to the Android app (package name and SHA-1 certificate fingerprint).
 
 ---
 

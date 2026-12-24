@@ -1,9 +1,13 @@
 $ErrorActionPreference = 'Stop'
 
-$Server = 'foodwastedb.database.windows.net'
+$Server = $env:ECOGRAB_DB_SERVER
 $Database = 'foodwastedb'
 $User = 'foodwastedb'
-$Password = 'REMOVED'
+$Password = $env:ECOGRAB_DB_PASSWORD
+
+if (-not $Server -or -not $Password) {
+    throw 'Set the ECOGRAB_DB_SERVER and ECOGRAB_DB_PASSWORD environment variables first.'
+}
 
 $Sql = @'
 SET NOCOUNT ON;

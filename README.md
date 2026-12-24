@@ -395,35 +395,21 @@ https://localhost:5001/swagger
 
 ### Configuration
 
-Secrets are not stored in the repository: `Jwt:SecretKey` and `GeminiConfig:ApiKey` are empty in `appsettings.json`. For local development, set them with .NET user secrets in `backend/FoodWaste.API`:
+Secrets are not stored in the repository: the connection string, `Jwt:SecretKey` and `GeminiConfig:ApiKey` are empty in `appsettings.json`. For local development, set them with .NET user secrets in `backend/FoodWaste.API`:
 
 ```bash
+dotnet user-secrets set "ConnectionStrings:DefaultConnection" "Server=your-server;Database=FoodWasteDb;User Id=your-user;Password=your-password;"
 dotnet user-secrets set "Jwt:SecretKey" "<at-least-32-random-characters>"
 dotnet user-secrets set "GeminiConfig:ApiKey" "<your-gemini-api-key>"
 ```
 
-User secrets are only read in the `Development` environment. On a server, use environment variables instead: `Jwt__SecretKey` and `GeminiConfig__ApiKey`.
+User secrets are only read in the `Development` environment. On a server, use environment variables instead: `ConnectionStrings__DefaultConnection`, `Jwt__SecretKey` and `GeminiConfig__ApiKey`.
 
 The API does not start without `Jwt:SecretKey`. Without `GeminiConfig:ApiKey` it runs, but the chatbot cannot answer.
 
 ### Database
 
-Configure the connection string in:
-
-```text
-backend/FoodWaste.API/appsettings.json
-backend/FoodWaste.API/appsettings.Development.json
-```
-
-Example:
-
-```json
-{
-  "ConnectionStrings": {
-    "DefaultConnection": "Server=your-server;Database=FoodWasteDb;User Id=your-user;Password=your-password;"
-  }
-}
-```
+The connection string is set in [Configuration](#configuration). The scripts in `backend/database` read the server and password from the `ECOGRAB_DB_SERVER` (host name only, e.g. `your-server.database.windows.net`) and `ECOGRAB_DB_PASSWORD` environment variables.
 
 > Never commit production credentials or sensitive connection strings.
 

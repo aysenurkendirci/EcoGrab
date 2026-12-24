@@ -1,9 +1,13 @@
 $ErrorActionPreference = 'Stop'
 
-$Server = 'foodwastedb.database.windows.net'
+$Server = $env:ECOGRAB_DB_SERVER
 $Database = 'foodwastedb'
 $User = 'foodwastedb'
-$Password = 'REMOVED'
+$Password = $env:ECOGRAB_DB_PASSWORD
+
+if (-not $Server -or -not $Password) {
+    throw 'Set the ECOGRAB_DB_SERVER and ECOGRAB_DB_PASSWORD environment variables first.'
+}
 
 $ConnectionString = "Server=tcp:$Server,1433;Initial Catalog=$Database;Persist Security Info=False;User ID=$User;Password=$Password;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
 $Connection = New-Object System.Data.SqlClient.SqlConnection
